@@ -8,6 +8,7 @@ Construction (current designs)
 * [[Bill of Materials (Pi Zero)]]
 * [[Cables]]
 * [[Assembled boards for sale]]
+* [[Hardware Assembly Guide]]
 
 Construction (older designs)
 * [[Bill of Materials (6/8-Bit Board)|Bill of Materials (6 and 8 Bit Boards)]]
